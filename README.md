@@ -76,7 +76,7 @@ Ini, TOML
 API_BASE_URL=[http://xxxxxx/api/v1/gps](http://xxxxx/api/v1/gps)
 
 # Key de Seguridad para comunicación App-Server
-API_KEY=K0rd35D13L4r4v31P455w0rdd3L4AplAqulv4E57035eGuR0
+API_KEY=xxxxxxxx
 📱 Configuración Crítica de Android
 Este proyecto requiere permisos específicos configurados en android/app/src/main/AndroidManifest.xml para funcionar en Android 11+.
 
